@@ -1,0 +1,7 @@
+*.xls
+*.xlsx
+*.csv
+raw/
+ready_to_upload/
+.venv/
+__pycache__/
